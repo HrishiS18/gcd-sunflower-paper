@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Equal Pairwise Greatest Common Divisors and Sunflowers</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f7f4ec;
+        --text: #1f2933;
+        --muted: #5b6470;
+        --accent: #0f6f78;
+        --border: #d8d2c3;
+        --panel: #fffdf7;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #17191c;
+          --text: #f2f0eb;
+          --muted: #b8b2a7;
+          --accent: #74d0d4;
+          --border: #3a3d43;
+          --panel: #202328;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: var(--bg);
+        color: var(--text);
+        font-family: Georgia, "Times New Roman", serif;
+        line-height: 1.55;
+      }
+
+      main {
+        width: min(760px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 72px 0;
+      }
+
+      .paper {
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: clamp(24px, 5vw, 48px);
+      }
+
+      h1 {
+        margin: 0 0 16px;
+        font-size: clamp(2rem, 5vw, 3rem);
+        line-height: 1.08;
+        font-weight: 700;
+        letter-spacing: 0;
+      }
+
+      .authors,
+      .meta {
+        color: var(--muted);
+        font-size: 1.05rem;
+      }
+
+      .authors {
+        margin: 0 0 6px;
+      }
+
+      .meta {
+        margin: 0 0 28px;
+      }
+
+      .abstract {
+        margin: 0 0 30px;
+      }
+
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 32px;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 10px 16px;
+        border: 1px solid var(--accent);
+        border-radius: 6px;
+        color: var(--accent);
+        text-decoration: none;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        font-weight: 650;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <article class="paper">
+        <h1>Equal Pairwise Greatest Common Divisors and Sunflowers</h1>
+        <p class="authors">Hrishi Sunder, Sourish Kumrawat, and Kireet Cheri</p>
+        <p class="meta">April 2026</p>
+        <p class="abstract">
+          We estimate the largest size of a subset of {1,...,N} containing no
+          r-element subset whose pairwise greatest common divisors are all
+          equal. The proof encodes integers by prime-power divisibility layers
+          and applies sunflower bounds for set systems.
+        </p>
+        <div class="links">
+          <a class="button" href="gcd_sunflower_obstruction.pdf">Read PDF</a>
+          <a class="button" href="gcd_sunflower_obstruction.tex">Download TeX</a>
+        </div>
+      </article>
+    </main>
+  </body>
+</html>
